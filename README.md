@@ -1,6 +1,6 @@
 # Moi, I'm Juhana! (ᵔᵕᵔ)ﾉ
 
-I'm a Master's student in **Software Engineering and Information Systems** at the **University of Oulu**, with a strong interest in software development, data analysis, and AI-assisted application development.
+I'm a Master's student in **Software Engineering and Information Systems** at the **University of Oulu**, with a strong interest in software development, efficient algorithms, and AI-assisted application development.
 
 ### Technologies
 
@@ -20,13 +20,13 @@ A Java desktop application demonstrating data structures and algorithms, includi
 
 Morse Communication Device for Rasperry Pi Pico W
 
-*More projects will be added as I continue developing, refining, and polishing them for publication.*
+*I'm continuously working on new projects and will be adding more to my portfolio as I clean them up and prepare them for sharing.*
 
 ### About Me
 
-I'm a persistent and fast learner who enjoys tackling technical challenges and continuously developing my skills. My background in national-level competitive sports has taught me discipline, determination, systematic working habits, and the ability to perform under pressure.
+I'm a persistent and fast learner who enjoys tackling technical challenges and continuously developing my skills. My background in national-level competitive sports has taught me discipline, determination, systematic working habits, and the ability to perform under pressure. My academic performance, reflected in a GPA of 4.6, demonstrates my strong analytical abilities, dedication, and capacity to understand and apply complex technical concepts. I combine this academic foundation with a practical, problem-solving mindset and a continuous drive to improve my skills.
 
-"I'm particularly interested in AI-assisted software development, effective algorithms, cloud solutions, and exploring new technologies."
+"I'm particularly interested in AI-assisted software development, efficient algorithms, cloud solutions, and exploring new technologies."
 
 ### My Motto
 
