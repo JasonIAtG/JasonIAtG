@@ -13,7 +13,7 @@ I'm a Master's student in **Software Engineering and Information Systems** at th
 
 ### Featured Projects
 
-**[TIRA Coders](https://github.com/JasonIAtG/java-algorithms-portfolio)**
+**[java-algorithms-portfolio](https://github.com/JasonIAtG/java-algorithms-portfolio)**
 
 A Java desktop application demonstrating data structures and algorithms, including binary search trees, hash tables, queues, and graphs.
 
