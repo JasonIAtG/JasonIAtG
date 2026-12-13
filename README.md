@@ -27,7 +27,7 @@ Morse Communication Device for Rasperry Pi Pico W
 
 I'm a persistent and fast learner who enjoys tackling technical challenges and continuously developing my skills. My background in competitive sports has taught me discipline, determination, systematic working habits, and the ability to perform under pressure. My academic performance, reflected in a GPA of 4.6, demonstrates my strong analytical abilities, dedication, and capacity to understand and apply complex technical concepts. I combine this academic foundation with a practical, problem-solving mindset and a continuous drive to improve my skills.
 
-"I'm particularly interested in AI-assisted software development, efficient algorithms, cloud solutions, and exploring new technologies."
+I'm particularly interested in AI-assisted software development, efficient algorithms, cloud solutions, and exploring new technologies.
 
 ### My Motto
 
