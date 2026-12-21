@@ -21,6 +21,10 @@ A Java desktop application demonstrating data structures and algorithms, includi
 
 Morse Communication Device for Rasperry Pi Pico W
 
+**[simplyChat (working title)](https://github.com/JasonIAtG/simplyChat)**
+
+A docker containerized chat application running on CSC Rahti.
+
 *I'm continuously working on new projects and will be adding more to my portfolio as I clean them up and prepare them for sharing.*
 
 ### About Me
